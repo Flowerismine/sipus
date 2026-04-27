@@ -1,0 +1,17 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "devCommand": "next dev",
+  "installCommand": "npm install",
+  "regions": ["sin1"],
+  "crons": [
+    {
+      "path": "/api/cron/loans-overdue",
+      "schedule": "0 1 * * *"
+    },
+    {
+      "path": "/api/cron/reservations-expiry",
+      "schedule": "5 1 * * *"
+    }
+  ]
+}
